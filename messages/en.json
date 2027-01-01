@@ -4,7 +4,11 @@
     "testimonials": "What people think",
     "blog": "Blog",
     "download": "Download",
-    "cta": "Get the App"
+    "cta": "Try free"
+  },
+  "cta": {
+    "tryFree": "Try free",
+    "comingSoon": "Coming soon"
   },
   "meta": {
     "title": "Librea — Join your local community library",
@@ -19,7 +23,7 @@
     "eyebrow": "Our promise",
     "heading": "No catch. Just books.",
     "p1_title": "Free to use",
-    "p1_desc": "Download and use Librea for free.",
+    "p1_desc": "Use Librea for free, right in your browser.",
     "p2_title": "Safe and private",
     "p2_desc": "We never share your exact location, and reader ratings help you meet with confidence.",
     "p3_title": "Effortless by design",
@@ -84,12 +88,12 @@
   },
   "signupConfirmation": {
     "heading": "Your email is confirmed.",
-    "body": "Welcome, fellow librearian. Download the app, share your shelf, and help build the library with readers around you.",
+    "body": "Welcome, fellow librearian. Open Librea, share your shelf, and help build the library with readers around you.",
     "back": "Back to homepage"
   },
   "modal": {
-    "heading": "Get the Librea app",
-    "body": "Librea is now in public testing. Download the app, become a librearian, and start sharing your shelf with readers around you."
+    "heading": "Librea is open",
+    "body": "Librea now runs right in your browser, no download needed. Become a librearian and start sharing your shelf with readers around you."
   },
   "support": {
     "eyebrow": "Support",

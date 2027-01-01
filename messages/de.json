@@ -4,7 +4,11 @@
     "testimonials": "Was andere sagen",
     "blog": "Blog",
     "download": "Download",
-    "cta": "App laden"
+    "cta": "Kostenlos ausprobieren"
+  },
+  "cta": {
+    "tryFree": "Kostenlos ausprobieren",
+    "comingSoon": "Demnächst"
   },
   "meta": {
     "title": "Librea — Werde Teil deiner Nachbarschaftsbibliothek",
@@ -19,7 +23,7 @@
     "eyebrow": "Unser Versprechen",
     "heading": "Kein Haken. Nur Bücher.",
     "p1_title": "Kostenlos nutzen",
-    "p1_desc": "Librea herunterladen und kostenlos nutzen.",
+    "p1_desc": "Nutze Librea kostenlos, direkt im Browser.",
     "p2_title": "Sicher und privat",
     "p2_desc": "Wir teilen deinen genauen Standort nie, und Nutzerbewertungen helfen dir, dich mit gutem Gefühl zu treffen.",
     "p3_title": "Mühelos gemacht",
@@ -84,12 +88,12 @@
   },
   "signupConfirmation": {
     "heading": "Deine E-Mail wurde bestätigt.",
-    "body": "Willkommen im Kreis der Librearians. Lade die App herunter, teile dein Regal und bau mit an der Bibliothek — mit Lesern in deiner Nähe.",
+    "body": "Willkommen im Kreis der Librearians. Öffne Librea, teile dein Regal und bau mit an der Bibliothek — mit Lesern in deiner Nähe.",
     "back": "Zurück zur Startseite"
   },
   "modal": {
-    "heading": "Hol dir die Librea-App",
-    "body": "Librea befindet sich jetzt im öffentlichen Test. Lade die App herunter, werde Librearian und teile dein Regal mit Lesern in deiner Nähe."
+    "heading": "Librea ist offen",
+    "body": "Librea läuft jetzt direkt im Browser, ganz ohne Download. Werde Librearian und teile dein Regal mit Lesern in deiner Nähe."
   },
   "support": {
     "eyebrow": "Support",
