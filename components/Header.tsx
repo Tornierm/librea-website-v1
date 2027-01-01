@@ -9,7 +9,7 @@ import { useRouter, usePathname } from 'next/navigation';
 import { LibreaLogo } from '@/components/ui/LibreaLogo';
 import { useUI } from '@/components/providers/UIProvider';
 import { scrollToSection } from '@/lib/scroll';
-import { SIGNUP_URL } from '@/lib/links';
+import { APP_URL } from '@/lib/links';
 
 const Wrapper = styled.header`
   position: fixed;
@@ -283,7 +283,7 @@ export function Header() {
               {locale === 'en' ? 'DE' : 'EN'}
             </LocaleButton>
 
-            <CTAButton href={SIGNUP_URL}>
+            <CTAButton href={APP_URL}>
               {t('cta')}
             </CTAButton>
 
@@ -303,7 +303,7 @@ export function Header() {
                 {link.label}
               </MobileLink>
             ))}
-            <MobileCTA href={SIGNUP_URL}>
+            <MobileCTA href={APP_URL}>
               {t('cta')}
             </MobileCTA>
           </MobileMenu>
