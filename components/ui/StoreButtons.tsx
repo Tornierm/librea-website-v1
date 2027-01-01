@@ -98,7 +98,7 @@ export function StoreButtons({ fullWidth }: { fullWidth?: boolean }) {
   return (
     <Container $fullWidth={fullWidth}>
       <PrimaryButton href={SIGNUP_URL} $fullWidth={fullWidth}>
-        {t('tryFree')}
+        {t('signUp')}
         <ArrowRight size={18} aria-hidden="true" />
       </PrimaryButton>
 
