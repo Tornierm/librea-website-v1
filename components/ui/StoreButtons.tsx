@@ -3,7 +3,7 @@
 import styled from 'styled-components';
 import { useTranslations } from 'next-intl';
 import { ArrowRight } from 'lucide-react';
-import { SIGNUP_URL } from '@/lib/links';
+import { APP_URL } from '@/lib/links';
 
 const Container = styled.div<{ $fullWidth?: boolean }>`
   display: flex;
@@ -97,8 +97,8 @@ export function StoreButtons({ fullWidth }: { fullWidth?: boolean }) {
 
   return (
     <Container $fullWidth={fullWidth}>
-      <PrimaryButton href={SIGNUP_URL} $fullWidth={fullWidth}>
-        {t('signUp')}
+      <PrimaryButton href={APP_URL} $fullWidth={fullWidth}>
+        {t('tryFree')}
         <ArrowRight size={18} aria-hidden="true" />
       </PrimaryButton>
 
