@@ -9,6 +9,7 @@ import { useRouter, usePathname } from 'next/navigation';
 import { LibreaLogo } from '@/components/ui/LibreaLogo';
 import { useUI } from '@/components/providers/UIProvider';
 import { scrollToSection } from '@/lib/scroll';
+import { SIGNUP_URL } from '@/lib/links';
 
 const Wrapper = styled.header`
   position: fixed;
@@ -87,7 +88,8 @@ const RightGroup = styled.div`
   gap: 12px;
 `;
 
-const CTAButton = styled.button`
+const CTAButton = styled.a`
+  text-decoration: none;
   display: none;
   border: none;
   padding: 10px 20px;
@@ -195,7 +197,9 @@ const MobileLink = styled.button`
   }
 `;
 
-const MobileCTA = styled.button`
+const MobileCTA = styled.a`
+  text-decoration: none;
+  text-align: center;
   border: none;
   padding: 12px 20px;
   border-radius: var(--radius-sm);
@@ -279,7 +283,7 @@ export function Header() {
               {locale === 'en' ? 'DE' : 'EN'}
             </LocaleButton>
 
-            <CTAButton onClick={() => handleClick('download')}>
+            <CTAButton href={SIGNUP_URL}>
               {t('cta')}
             </CTAButton>
 
@@ -299,7 +303,7 @@ export function Header() {
                 {link.label}
               </MobileLink>
             ))}
-            <MobileCTA onClick={() => handleClick('download')}>
+            <MobileCTA href={SIGNUP_URL}>
               {t('cta')}
             </MobileCTA>
           </MobileMenu>
